@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Country Info Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="chatbot-header">
+            <h1>🌍 Country Information Chatbot</h1>
+            <p>Ask me about any country!</p>
+        </div>
+        
+        <div class="chat-box" id="chatBox">
+            <div class="message bot-message">
+                <p>Hello! I'm your Country Information Assistant. You can ask me about any country by typing its name. What would you like to know?</p>
+            </div>
+        </div>
+        
+        <div class="input-section">
+            <input 
+                type="text" 
+                id="userInput" 
+                placeholder="Enter country name (e.g., India, France, Japan)..."
+                autocomplete="off"
+            >
+            <button id="sendBtn" onclick="sendMessage()">Send</button>
+        </div>
+        
+        <div class="suggestions">
+            <h4>Quick Examples:</h4>
+            <button onclick="searchCountry('India')">India</button>
+            <button onclick="searchCountry('France')">France</button>
+            <button onclick="searchCountry('Japan')">Japan</button>
+            <button onclick="searchCountry('Brazil')">Brazil</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
